@@ -1,4 +1,4 @@
-USE language_portal;
+USE language_portal_2;
 
 INSERT INTO courses (title, price, description) VALUES
 ('Английский язык', 500.00, 'Интенсивный онлайн-курс для взрослых любого возраста'),

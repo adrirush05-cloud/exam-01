@@ -1,4 +1,4 @@
-USE language_portal;
+USE language_portal_2;
 
 SELECT * FROM courses;
 SELECT * FROM tariffs;

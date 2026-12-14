@@ -1,6 +1,6 @@
-CREATE DATABASE IF NOT EXISTS language_portal
+CREATE DATABASE IF NOT EXISTS language_portal_2
   CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE language_portal;
+USE language_portal_2;
 
 CREATE TABLE courses (
   id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
