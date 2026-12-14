@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Запись — Языковой портал</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container row">
+      <a href="index.html" class="logo"><span>Я</span> Языковой портал</a>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="courses.html">Курсы</a>
+        <a href="signup.html" class="btn-outline active">Записаться</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container main">
+    <div class="form-card" id="box-form">
+      <h1>Запись на бесплатный урок</h1>
+      <p class="sub">Оставьте контакты — мы свяжемся и подберём группу.</p>
+      <form id="signup" novalidate>
+        <div class="field"><label>ФИО</label><input id="fio" placeholder="Иванов Иван Иванович"></div>
+        <div class="field"><label>Телефон</label><input id="phone" placeholder="+7(___)-___-__-__"></div>
+        <div class="field"><label>E-mail</label><input id="email" placeholder="name@example.com"></div>
+        <div class="field"><label>Курс</label>
+          <select id="course">
+            <option value="">Выберите курс</option>
+            <option value="1">Английский язык</option>
+            <option value="2">Китайский язык</option>
+            <option value="3">Итальянский язык</option>
+            <option value="4">Испанский язык</option>
+          </select>
+        </div>
+        <div class="field check">
+          <label><input type="checkbox" id="agree"> Я согласен на обработку персональных данных</label>
+        </div>
+        <button type="submit" class="btn-orange full">Записаться</button>
+      </form>
+    </div>
+    <div class="form-card center" id="box-ok" hidden>
+      <div class="ok-icon">✓</div>
+      <h1>Вы записаны!</h1>
+      <div class="ok-btns">
+        <a href="index.html" class="btn-outline">На главную</a>
+        <a href="courses.html" class="btn-orange">Смотреть курсы</a>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container foot-grid">
+      <div><div class="logo white"><span>Я</span> Языковой портал</div><small>Онлайн-школа иностранных языков</small></div>
+      <div><b>Контакты</b><p>Адрес: г. Тверь, ул. Тверская, д. 10, офис 1<br>Телефон: +7(575)-123-45-67<br>E-mail: gegry@gmail.com</p></div>
+    </div>
+  </footer>
+  <script src="js/validate.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+CREATE DATABASE IF NOT EXISTS language_portal
+  CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE language_portal;
+
+CREATE TABLE courses (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  title VARCHAR(120) NOT NULL,
+  price DECIMAL(10,2) NOT NULL,
+  description VARCHAR(500) NOT NULL
+) ENGINE=InnoDB;
+
+CREATE TABLE tariffs (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(60) NOT NULL
+) ENGINE=InnoDB;
+
+CREATE TABLE course_prices (
+  course_id INT UNSIGNED NOT NULL,
+  tariff_id INT UNSIGNED NOT NULL,
+  lesson_price DECIMAL(10,2) NOT NULL,
+  PRIMARY KEY (course_id, tariff_id),
+  FOREIGN KEY (course_id) REFERENCES courses(id),
+  FOREIGN KEY (tariff_id) REFERENCES tariffs(id)
+) ENGINE=InnoDB;
+
+CREATE TABLE applications (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  fio VARCHAR(150) NOT NULL,
+  phone VARCHAR(20) NOT NULL,
+  email VARCHAR(120) NOT NULL,
+  course_id INT UNSIGNED NOT NULL,
+  consent TINYINT(1) NOT NULL DEFAULT 1,
+  status VARCHAR(20) NOT NULL DEFAULT 'new',
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  CONSTRAINT fk_app_course FOREIGN KEY (course_id)
+    REFERENCES courses(id) ON DELETE RESTRICT
+) ENGINE=InnoDB;
